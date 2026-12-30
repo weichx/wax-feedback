@@ -1,0 +1,9 @@
+name: Feature / feedback
+description: An idea, a rough edge, or something confusing
+labels: [feedback]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What were you trying to do, and what got in the way?
+    validations: {required: true}

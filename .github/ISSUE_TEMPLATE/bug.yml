@@ -1,0 +1,33 @@
+name: Bug report
+description: Something crashed, miscompiled, or behaved wrongly
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Wax version
+      description: Output of `wax --version`
+    validations: {required: true}
+  - type: input
+    id: os
+    attributes:
+      label: OS and architecture
+      placeholder: macOS 15 arm64 / Windows 11 x64 / Ubuntu 24.04 x64
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you run?
+      description: Exact command(s) and the smallest code that shows the problem.
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+      description: Paste full compiler or runtime output, including any panic text.
+    validations: {required: true}
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Attach a project zip or a waxdbg recording if you have one.
